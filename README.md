@@ -13,6 +13,14 @@ checking on every path.
 
 *The cell in RoboDK: the UR10 on its Lucas RC3-1Y1R gantry, the car loaded with its spray curves, inside the hall.*
 
+<p align="center">
+  <a href="https://github.com/kk-Dollar/Projects_demo/blob/main/car_painting_cell/media/car_painting_cell.mp4">
+    <img src="https://raw.githubusercontent.com/kk-Dollar/Projects_demo/main/car_painting_cell/media/car_painting_preview.gif" width="640" alt="Demo: Auto_Main painting the car with the live coverage overlay" />
+  </a>
+  <br/>
+  <sub>▶ <b>Demo video:</b> <code>Auto_Main</code> running with the live coverage overlay (click for the full video)</sub>
+</p>
+
 > **Honesty note.** The paint is shown as a **computed coverage overlay** (thin red strips
 > ray-cast from the gun onto the shell), not a physical particle-spray simulation — RoboDK's
 > particle spray reported 0 % "in" for every normal-size cone on this model and was too slow.
